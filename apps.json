@@ -1,0 +1,87 @@
+{
+  "loja": {
+    "nome": "Verity",
+    "frase": "Apps leves, gratuitos e direto no navegador",
+    "autor": "João Vitor Sousa",
+    "github": "https://github.com/jaum8800",
+    "email": "jvfsousa2006@gmail.com",
+    "destaque": "ta-vindo"
+  },
+  "apps": [
+    {
+      "id": "ta-vindo",
+      "nome": "Tá Vindo",
+      "subtitulo": "Ônibus ao vivo, trem e metrô de São Paulo",
+      "categoria": "Mobilidade, São Paulo",
+      "versao": "1.5.0",
+      "versaoAutomatica": "../ta-vindo/versao.json",
+      "cor": "#a8c7ff",
+      "letra": "#0f1c33",
+      "icone": "apps/ta-vindo/icone.svg",
+      "abrir": "https://jaum8800.github.io/ta-vindo/",
+      "codigo": "https://github.com/jaum8800/ta-vindo",
+      "apk": "",
+      "chamada": "Saiba quando o ônibus chega e como ir de trem e metrô",
+      "aviso": "Abre no navegador, ocupa poucos megas e não precisa baixar na loja do celular.",
+      "resumo": "Mostra os ônibus que estão chegando no ponto perto de você, monta o caminho juntando ônibus, trem e metrô, e avisa a hora de descer.",
+      "destaques": [
+        "Previsão de chegada com o GPS dos ônibus da SPTrans",
+        "Rota passo a passo, dizendo onde trocar e quanto andar",
+        "Alerta dois pontos antes de descer",
+        "Contador das 3 horas do Bilhete Único",
+        "Tempo a pé, de bicicleta, de moto e de carro, lado a lado"
+      ],
+      "selos": ["100% grátis", "Sem anúncios", "Abre sem internet", "Instala na tela inicial"],
+      "nota": "Sem internet, valem os horários da tabela. O mapa e os ônibus ao vivo precisam de conexão.",
+      "novidades": [
+        "Pesquisa instantânea de 4 mil lugares de São Paulo",
+        "Rotas com trem e metrô a qualquer hora",
+        "Modo bicicleta"
+      ],
+      "prints": [
+        { "arquivo": "apps/ta-vindo/1-rotas.webp", "texto": "Rota da Sé até a USP, com o tempo de cada jeito de ir" },
+        { "arquivo": "apps/ta-vindo/2-passos.webp", "texto": "Passo a passo, mostrando onde trocar do trem para o metrô" },
+        { "arquivo": "apps/ta-vindo/3-navegacao.webp", "texto": "Navegação com mapa inclinado e a próxima curva" },
+        { "arquivo": "apps/ta-vindo/4-ponto.webp", "texto": "Próximos ônibus de um ponto da Lapa" },
+        { "arquivo": "apps/ta-vindo/5-pesquisa.webp", "texto": "Pesquisa de lugares enquanto a pessoa digita" }
+      ]
+    },
+    {
+      "id": "mist",
+      "nome": "Mist",
+      "subtitulo": "Painel de finanças, agenda, notas e rotina",
+      "categoria": "Produtividade, organização",
+      "versao": "",
+      "versaoAutomatica": "",
+      "cor": "#6a1fb5",
+      "letra": "#ffffff",
+      "icone": "apps/mist/icone.svg",
+      "abrir": "https://jaum8800.github.io/Mist-Projeto/",
+      "codigo": "https://github.com/jaum8800/Mist-Projeto",
+      "apk": "",
+      "chamada": "",
+      "aviso": "",
+      "resumo": "Junta o dinheiro, os compromissos e as tarefas do dia em um lugar só. Você anota o que gastou e vê na hora quanto sobrou.",
+      "destaques": [
+        "Entradas e saídas, com o saldo de cada banco",
+        "Agenda do mês e tarefas do dia",
+        "Notas rápidas",
+        "Registro de treino e alimentação",
+        "Backup dos dados em um arquivo"
+      ],
+      "selos": ["100% grátis", "Sem anúncios", "Sem cadastro", "Atalho na tela inicial"],
+      "nota": "Precisa de internet para abrir. O que você anota fica só no seu aparelho. Se limpar os dados do navegador, tudo some, então baixe o backup de vez em quando.",
+      "novidades": [
+        "Visual novo, com tema claro e escuro",
+        "Extrato agrupado por dia",
+        "Botão para esconder os valores"
+      ],
+      "prints": [
+        { "arquivo": "apps/mist/1-inicio.webp", "texto": "Tela inicial com saldo e resumo do mês" },
+        { "arquivo": "apps/mist/2-financas.webp", "texto": "Finanças, com saldo por conta e novo lançamento" },
+        { "arquivo": "apps/mist/3-agenda.webp", "texto": "Agenda do mês" },
+        { "arquivo": "apps/mist/4-notas.webp", "texto": "Notas e tarefas" }
+      ]
+    }
+  ]
+}

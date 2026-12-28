@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Verity | Apps leves e gratuitos</title>
+  <meta name="description" content="Apps gratuitos que abrem direto no navegador: Tá Vindo, para ônibus, trem e metrô de São Paulo, e Mist, para finanças, agenda e notas.">
+  <meta property="og:title" content="Verity">
+  <meta property="og:description" content="Apps leves, gratuitos e direto no navegador">
+  <meta property="og:image" content="https://jaum8800.github.io/verity/capa.png">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#f4f5f6">
+  <link rel="icon" href="icone.svg" type="image/svg+xml">
+  <link rel="preload" href="archivo.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="estilo.css">
+  <script>try { const t = localStorage.getItem('verity:tema'); if (t) document.documentElement.dataset.tema = t; } catch {}</script>
+</head>
+<body>
+  <header class="topo">
+    <a class="marca" href="#" aria-label="Verity, início"><svg viewBox="0 0 48 48" aria-hidden="true"><path d="M9 15 21 37 40 10" /></svg><span><b>Verity</b><small id="frase">Apps leves, gratuitos e direto no navegador</small></span></a>
+    <button id="tema" class="redondo" type="button"></button>
+  </header>
+  <main>
+    <section id="destaque" aria-label="Destaque"></section>
+    <section aria-labelledby="titulo-apps"><h2 id="titulo-apps">Aplicativos</h2><ul id="lista"></ul></section>
+    <noscript><p>Ligue o JavaScript, ou abra direto: <a href="https://jaum8800.github.io/ta-vindo/">Tá Vindo</a> e <a href="https://jaum8800.github.io/Mist-Projeto/">Mist</a>.</p></noscript>
+  </main>
+  <footer id="rodape"></footer>
+  <dialog id="gaveta" aria-labelledby="gaveta-nome"></dialog>
+  <dialog id="instalar" aria-labelledby="instalar-nome"></dialog>
+  <script src="loja.js" type="module"></script>
+</body>
+</html>
